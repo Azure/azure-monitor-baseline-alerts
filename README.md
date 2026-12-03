@@ -8,11 +8,12 @@
 > 
 > **AMBA Project – Transition and Planned Archival**
 >
-> [Azure Monitor health models](https://learn.microsoft.com/en-us/azure/azure-monitor/health-models/overview) has emerged as the strategic direction and recommended approach for monitoring the health of Azure environments. In response, AMBA is aligning with this direction, shifting its focus from individual resource-level alerts towards modelling and monitoring the overall health of Azure resources and services.
+> [Azure Monitor health models](https://aka.ms/ahm/docs) are now the recommended approach for monitoring the health of Azure environments. Rather than focusing on individual resource-level alerts, health models represent Azure resources and services as interconnected components, providing a contextual view of overall workload health.
 >
-> This represents a natural progression of the work pioneered by the AMBA project. The experience, insights and community feedback gathered through AMBA are helping to inform, refine and shape the Azure Monitor health models approach.
+> This is a natural evolution of the work started by the AMBA project. AMBA provided customers with a consistent, best-practice foundation for Azure alerting at scale, covering key metrics and recommended thresholds. Health Models build on this by connecting those signals to provide a broader view of workload health. The experience, insights and community feedback from AMBA continue to inform and shape the Azure Monitor health models approach.
 >
-> **As these capabilities become fully established within Microsoft's official guidance, the AMBA project will ultimately be archived.** Its legacy will live on through the principles, learnings and contributions that have helped shape the future of Azure monitoring.
+> **As these capabilities become fully established within Microsoft's official guidance, the AMBA project will be archived.** Its legacy will live on through the principles, learnings and contributions that have helped shape the future of monitoring on Azure. The archived project will remain publicly accessible as a reference.
+>
 
 Welcome to the **Azure Monitor Baseline Alerts (AMBA)** repo!  The purpose of this site is to provide best practice guidance around key alerts metrics and their thresholds.
 
