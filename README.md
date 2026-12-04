@@ -5,7 +5,7 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Azure/azure-monitor-baseline-alerts/badge)](https://scorecard.dev/viewer/?uri=github.com/Azure/azure-monitor-baseline-alerts)
 
 > [!IMPORTANT]
-> 
+>
 > **AMBA Project – Transition and Planned Archival**
 >
 > [Azure Monitor health models](https://aka.ms/ahm/docs) are now the recommended approach for monitoring the health of Azure environments. Rather than focusing on individual resource-level alerts, health models represent Azure resources and services as interconnected components, providing a contextual view of overall workload health.
